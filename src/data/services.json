@@ -1,0 +1,8 @@
+[
+  { "id": "umum", "icon": "🩺", "name": "Poli Umum", "description": "Pemeriksaan kesehatan umum dan rujukan ke spesialis." },
+  { "id": "anak", "icon": "🧸", "name": "Poli Anak", "description": "Tumbuh kembang, imunisasi, dan penyakit anak." },
+  { "id": "kandungan", "icon": "🤰", "name": "Poli Kandungan", "description": "Pemeriksaan kehamilan, USG, dan kesehatan reproduksi." },
+  { "id": "penyakit-dalam", "icon": "🫁", "name": "Poli Penyakit Dalam", "description": "Diabetes, hipertensi, dan gangguan organ dalam." },
+  { "id": "gigi", "icon": "🦷", "name": "Poli Gigi", "description": "Tambal, cabut, scaling, dan perawatan saluran akar." },
+  { "id": "jantung", "icon": "❤️", "name": "Poli Jantung", "description": "EKG, echo jantung, dan konsultasi kardiologi." }
+]

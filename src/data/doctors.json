@@ -1,0 +1,9 @@
+[
+  { "id": 1, "name": "dr. Andi Pratama", "serviceId": "umum", "schedule": [{ "day": "Senin", "time": "08.00 – 12.00" }, { "day": "Rabu", "time": "08.00 – 12.00" }] },
+  { "id": 2, "name": "dr. Sari Wulandari", "serviceId": "umum", "schedule": [{ "day": "Selasa", "time": "13.00 – 17.00" }, { "day": "Kamis", "time": "13.00 – 17.00" }] },
+  { "id": 3, "name": "dr. Budi Santoso, Sp.A", "serviceId": "anak", "schedule": [{ "day": "Senin", "time": "09.00 – 12.00" }, { "day": "Jumat", "time": "09.00 – 11.00" }] },
+  { "id": 4, "name": "dr. Rina Kartika, Sp.OG", "serviceId": "kandungan", "schedule": [{ "day": "Selasa", "time": "08.00 – 11.00" }, { "day": "Sabtu", "time": "08.00 – 11.00" }] },
+  { "id": 5, "name": "dr. Hendra Gunawan, Sp.PD", "serviceId": "penyakit-dalam", "schedule": [{ "day": "Rabu", "time": "14.00 – 17.00" }, { "day": "Jumat", "time": "14.00 – 17.00" }] },
+  { "id": 6, "name": "drg. Maya Lestari", "serviceId": "gigi", "schedule": [{ "day": "Senin", "time": "13.00 – 16.00" }, { "day": "Kamis", "time": "08.00 – 12.00" }] },
+  { "id": 7, "name": "dr. Fajar Ramadhan, Sp.JP", "serviceId": "jantung", "schedule": [{ "day": "Kamis", "time": "09.00 – 12.00" }, { "day": "Sabtu", "time": "09.00 – 12.00" }] }
+]

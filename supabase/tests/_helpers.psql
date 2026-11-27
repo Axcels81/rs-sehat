@@ -1,0 +1,44 @@
+-- Helper tes bersama. Dimuat setiap file tes lewat `\ir _helpers.psql` di dalam
+-- transaksi tes, jadi ikut di-rollback. Berekstensi .psql agar tidak dijalankan
+-- pg_prove sebagai file tes tersendiri.
+
+create schema if not exists tests;
+grant usage on schema tests to anon, authenticated;
+
+-- Membuat akun uji; profil Pasien dibuat otomatis oleh trigger. p_admin = true menjadikannya Admin.
+create or replace function tests.buat_pengguna(p_id uuid, p_email text, p_admin boolean default false)
+returns uuid language plpgsql as $$
+begin
+  insert into auth.users (id, email, raw_user_meta_data)
+  values (p_id, p_email, jsonb_build_object('full_name', p_email));
+  if p_admin then
+    update public.profiles set role = 'admin' where id = p_id;
+  end if;
+  return p_id;
+end $$;
+
+-- Bertindak sebagai pengguna yang login (seperti request dari supabase-js)
+create or replace function tests.sebagai(p_id uuid)
+returns void language plpgsql as $$
+begin
+  perform set_config('role', 'authenticated', true);
+  perform set_config('request.jwt.claims', json_build_object('sub', p_id, 'role', 'authenticated')::text, true);
+end $$;
+
+-- Bertindak sebagai pengunjung yang belum login
+create or replace function tests.sebagai_anon()
+returns void language plpgsql as $$
+begin
+  perform set_config('role', 'anon', true);
+  perform set_config('request.jwt.claims', '{"role":"anon"}', true);
+end $$;
+
+-- Kembali ke superuser untuk menyiapkan fixture yang melewati RLS
+create or replace function tests.sebagai_postgres()
+returns void language plpgsql as $$
+begin
+  perform set_config('role', 'postgres', true);
+  perform set_config('request.jwt.claims', '', true);
+end $$;
+
+grant execute on all functions in schema tests to anon, authenticated;

@@ -1,0 +1,24 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 600" role="img" aria-label="Ilustrasi tim dokter">
+  <rect width="800" height="600" fill="#e8f1fc"/>
+  <circle cx="620" cy="140" r="110" fill="#d4e6fb"/>
+  <circle cx="150" cy="470" r="140" fill="#d4e6fb"/>
+  <g transform="translate(250 120)">
+    <path d="M-110 480 C-110 330 -70 270 0 270 C70 270 110 330 110 480 Z" fill="#ffffff" stroke="#c7d6ea" stroke-width="4"/>
+    <path d="M-30 275 L0 340 L30 275" fill="#5b8fd6"/>
+    <rect x="-22" y="200" width="44" height="80" rx="18" fill="#e0b48f"/>
+    <circle cx="0" cy="160" r="72" fill="#e9c19e"/>
+    <path d="M-74 150 C-74 70 74 70 74 150 C60 110 -60 110 -74 150 Z" fill="#3b2a20"/>
+    <path d="M-45 300 C-60 380 -10 400 10 370" fill="none" stroke="#2c3e50" stroke-width="7" stroke-linecap="round"/>
+    <circle cx="12" cy="366" r="13" fill="#2c3e50"/>
+  </g>
+  <g transform="translate(540 150)">
+    <path d="M-105 450 C-105 310 -65 255 0 255 C65 255 105 310 105 450 Z" fill="#0a3d91"/>
+    <rect x="-20" y="190" width="40" height="75" rx="16" fill="#b9825c"/>
+    <circle cx="0" cy="150" r="68" fill="#c48f69"/>
+    <path d="M-70 155 C-80 40 80 40 70 155 C70 105 40 85 0 85 C-40 85 -70 105 -70 155 Z" fill="#1f1a17"/>
+    <path d="M-70 150 C-80 230 -60 260 -50 270 L-40 160 Z" fill="#1f1a17"/>
+    <path d="M70 150 C80 230 60 260 50 270 L40 160 Z" fill="#1f1a17"/>
+    <rect x="25" y="300" width="50" height="64" rx="6" fill="#fff"/>
+    <rect x="34" y="314" width="32" height="5" fill="#9bb5d8"/><rect x="34" y="326" width="32" height="5" fill="#9bb5d8"/><rect x="34" y="338" width="22" height="5" fill="#9bb5d8"/>
+  </g>
+</svg>

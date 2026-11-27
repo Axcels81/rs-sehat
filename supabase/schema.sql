@@ -1,0 +1,3 @@
+-- File ini tidak dipakai lagi.
+-- Skema database sekarang ada di supabase/migrations/ dan diterapkan lewat Supabase CLI.
+-- Lihat bagian "Database & tes" di README.
